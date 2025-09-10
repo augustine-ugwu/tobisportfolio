@@ -19,6 +19,15 @@ export const projects = [
     type: "Brand Design",
   },
   {
+    title: "Patoosh Café Brand Identity",
+    description:
+      "A complete brand identity design for Patoosh Café, showcasing logo, typography, color palette, and brand guidelines.",
+    image: "/images/patoosh-thumbnail.jpg",
+    mediaLink: "/images/patoosh-brand-identity.pdf",
+    linkType: "View PDF",
+    type: "Brand Identity",
+  },
+  {
     title: "Product Visualization",
     description:
       "An engaging animation designed created for a premium brand. Combines sleek motion design, dynamic transitions, and polished visuals.",

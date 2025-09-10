@@ -5,8 +5,14 @@ import { motion } from "framer-motion";
 
 const experiences = [
   {
+    role: "Brand Strategist - Patoosh Café Kano",
+    period: "April 2025 - Present",
+    description:
+      "Led the development of a comprehensive brand identity system, including logo, typography, and visual guidelines tailored to Patoosh Café's cultural and urban appeal. Designed and launched the official Brand Identity to standardize communication across digital and physical touchpoints. Worked closely with management to align brand messaging with customer experience, driving consistency in marketing campaigns, in-store visuals, and social media presence.",
+  },
+  {
     role: "Creative Director - Demand Point Skills and Services",
-    period: "2024 - Present",
+    period: "Jan 2024 - Mar 2025",
     description:
       "Joined initially to craft high-end UI designs for their mobile app, later expanded to delivering premium visual content, motion graphics, and 3D assets for digital campaigns. Currently leading creative direction on branding and interactive design solutions.",
   },
